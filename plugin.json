@@ -1,0 +1,18 @@
+{
+    "id": "pteroca",
+    "name": "PteroCA Pelican Addon",
+    "author": "PteroCA.com",
+    "version": "1.0.0",
+    "description": "Lets PteroCA create client API keys, manage administrator accounts and sign users in with single sign-on.",
+    "category": "plugin",
+    "url": "https://github.com/PteroCA-Org/pelican-addon",
+    "update_url": "https://github.com/PteroCA-Org/pelican-addon/releases/latest/download/update.json",
+    "namespace": "Pteroca\\PelicanAddon",
+    "class": "PterocaPlugin",
+    "panels": [
+        "admin"
+    ],
+    "panel_version": "^1.0.0",
+    "api_version": 1,
+    "composer_packages": null
+}
